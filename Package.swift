@@ -19,7 +19,7 @@ let package = Package(
     ],
     dependencies: [
         // Dependencies declare other packages that this package depends on.
-        .package(url: "https://github.com/groue/GRDB.swift", from: "7.0.0"),
+        .package(url: "https://github.com/Happ-Travel/happ-grdb-flex.git", revision: "2166e624d642e090f5a2f0ae3a7429808662389c"),
     ],
     targets: [
         // Targets are the basic building blocks of a package. A target can define a module or a test suite.
@@ -27,13 +27,13 @@ let package = Package(
         .target(
             name: "GRDBQuery",
             dependencies: [
-                .product(name: "GRDB", package: "GRDB.swift"),
+                .product(name: "GRDB-dynamic", package: "happ-grdb-flex"),
             ]),
         .testTarget(
             name: "GRDBQueryTests",
             dependencies: [
                 "GRDBQuery",
-                .product(name: "GRDB", package: "GRDB.swift"),
+                .product(name: "GRDB-dynamic", package: "happ-grdb-flex"),
             ]),
     ]
 )
